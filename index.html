@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unwinnable Pong</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Unwinnable Pong</h1>
+        <div class="score-board">
+            <div class="score">
+                <span>Player: <span id="player-score">0</span></span>
+                <span>AI: <span id="ai-score">0</span></span>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="800" height="400"></canvas>
+        <div class="controls">
+            <p>Use W/S or Arrow Keys to move your paddle</p>
+            <p>Press SPACE to start/pause • R to reset</p>
+            <p class="warning">⚠️ This game is designed to be impossible to win!</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
